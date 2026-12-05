@@ -12,7 +12,6 @@ A MERN-stack capstone project with role-based access for Customers, Support Agen
 cd backend
 npm install
 ```
-Copy `.env.example` to `.env` and fill in your MongoDB connection string and a long JWT secret.
 
 Windows PowerShell:
 ```powershell
