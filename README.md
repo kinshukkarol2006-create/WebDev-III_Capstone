@@ -1,3 +1,7 @@
+## Author
+- **Name:** Kinshuk Karol
+- **Roll Number:** 2501730171
+
 # HelpDesk – Customer Support Ticketing System
 
 A MERN-stack capstone project with role-based access for Customers, Support Agents and Admins.
